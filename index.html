@@ -1,0 +1,779 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>MoneyWise | Grow Your Possibilities</title>
+
+    <meta name="description"
+        content="MoneyWise helps students understand, manage and grow their money.">
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- WELCOME SCREEN -->
+    <section id="welcome-screen" class="welcome-screen">
+
+        <div class="welcome-stars" aria-hidden="true">
+            ✦       ·          ✧       ·
+        </div>
+
+        <header class="welcome-header">
+            <div class="brand">
+                <span class="brand-symbol">☾</span>
+                <span>MONEYWISE</span>
+            </div>
+
+            <span class="welcome-label">YOUR FINANCIAL UNIVERSE</span>
+        </header>
+
+        <main class="welcome-content">
+
+            <div class="moon-illustration" aria-hidden="true">
+                ☾
+            </div>
+
+            <p class="eyebrow">A LITTLE SPACE TO GROW</p>
+
+            <h1>
+                Grow your money.<br>
+                <span>Grow your possibilities.</span>
+            </h1>
+
+            <p class="welcome-description">
+                Every little choice plants a seed.
+                Every smart decision helps it grow.
+                Welcome to your own little financial universe.
+            </p>
+                <button id="enter-garden" class="primary-button">
+                    Enter The Garden ✦
+                </button>
+                <button id="explore-demo" class="secondary-button">
+                    Explore Kabir's journey
+                </button>
+            </div>
+
+            <p class="welcome-footer">
+                YOUR JOURNEY BEGINS WITH ONE LITTLE SEED
+            </p>
+
+        </main>
+
+    </section>
+
+
+    <!-- MAIN APPLICATION -->
+    <div id="app" class="app hidden">
+
+        <!-- SIDEBAR -->
+        <aside class="sidebar">
+
+            <div class="brand sidebar-brand">
+                <span class="brand-symbol">☾</span>
+                <span>MONEYWISE</span>
+            </div>
+
+            <p class="nav-heading">YOUR UNIVERSE</p>
+
+            <nav class="navigation">
+
+                <button class="nav-link active" data-page="garden">
+                    <span>✿</span> The Garden
+                </button>
+
+                <button class="nav-link" data-page="transactions">
+                    <span>↗</span> Transactions
+                </button>
+
+                <button class="nav-link" data-page="quest">
+                    <span>✧</span> The Quest
+                </button>
+
+                <button class="nav-link" data-page="seasons">
+                    <span>☾</span> The Seasons
+                </button>
+
+                <button class="nav-link" data-page="streak">
+                    <span>🔥</span> No-Spend Streak
+                </button>
+
+                <button class="nav-link" data-page="achievements">
+                    <span>🏆</span> Achievements
+                </button>
+
+                <button class="nav-link" data-page="observatory">
+                    <span>✦</span> The Insights
+                </button>
+
+                <button class="nav-link" data-page="companion">
+                    <span>❋</span> Your Companion
+                </button>
+
+            </nav>
+
+            <div class="sidebar-bottom">
+                <p>Small steps. Beautiful growth.</p>
+            </div>
+
+        </aside>
+
+
+        <!-- MAIN CONTENT -->
+        <main class="main-content">
+
+            <header class="topbar">
+                <div>
+                    <p class="topbar-label">YOUR LITTLE UNIVERSE</p>
+                    <h2 id="page-heading">The Garden</h2>
+                </div>
+
+                <div class="topbar-right">
+                    <span class="moon-icon">☾</span>
+                    <span class="profile-circle">M</span>
+                </div>
+            </header>
+
+
+            <!-- GARDEN PAGE -->
+            
+            <section class="page-section active" id="garden-page">
+            <div class="celestial-garden" id="celestial-garden">
+
+    <!-- Night sky -->
+    <div class="garden-sky">
+        <div class="garden-moon"></div>
+        <div class="garden-stars">✦　·　✧　　·　✦　　✧　·　</div>
+        <div class="garden-stars garden-stars-two">·　✧　　✦　·　　✧　　·</div>
+
+        <!-- Fireflies -->
+        <span class="firefly firefly-one"></span>
+        <span class="firefly firefly-two"></span>
+        <span class="firefly firefly-three"></span>
+        <span class="firefly firefly-four"></span>
+        <span class="firefly firefly-five"></span>
+
+        <!-- Butterfly -->
+        <span class="garden-butterfly" aria-label="Flying butterfly">🦋</span>
+    </div>
+
+    <!-- Distant hills -->
+    <div class="garden-hill hill-back"></div>
+    <div class="garden-hill hill-front"></div>
+
+    <!-- Main garden -->
+    <div class="garden-ground">
+
+        <div class="garden-sign">
+            <span>✧</span>
+            YOUR LITTLE WORLD
+            <span>✧</span>
+        </div>
+
+        <div class="garden-plants" id="garden-plants">
+
+            <div class="garden-flower flower-left">
+                <span class="flower-stem"></span>
+                <span class="flower-head">✿</span>
+                <span class="flower-leaf"></span>
+            </div>
+
+            <div class="garden-flower flower-middle">
+                <span class="flower-stem"></span>
+                <span class="flower-head">✿</span>
+                <span class="flower-leaf"></span>
+            </div>
+
+            <div class="garden-flower flower-right">
+                <span class="flower-stem"></span>
+                <span class="flower-head">❀</span>
+                <span class="flower-leaf"></span>
+            </div>
+
+            <div class="garden-flower flower-small">
+                <span class="flower-stem"></span>
+                <span class="flower-head">✿</span>
+            </div>
+
+            <div class="garden-sprout" id="garden-sprout">
+                <span class="sprout-stem"></span>
+                <span class="sprout-leaf leaf-left"></span>
+                <span class="sprout-leaf leaf-right"></span>
+                <span class="sprout-bloom">✿</span>
+            </div>
+
+        </div>
+
+        <div class="garden-ground-details">
+            <span>✧</span>
+            <span>·</span>
+            <span>✦</span>
+            <span>·</span>
+            <span>✧</span>
+        </div>
+
+        <button class="garden-message-button" id="garden-message-button">
+            ✨ Visit your garden
+        </button>
+    
+    </div>
+
+    <div class="garden-caption" id="garden-caption">
+        Every little saving helps something beautiful grow.
+    </div>
+
+</div>
+
+
+
+<button class="smart-bell" id="smart-bell" aria-label="Open smart alerts">
+    <span class="bell-icon">🔔</span>
+    <span class="bell-label">SMART ALERTS</span>
+    <span class="notification-dot"></span>
+</button>
+
+
+ <div class="alert-overlay" id="alert-overlay">
+    <div class="alert-window">
+        <div class="alert-window-header">
+            <div>
+                <p class="eyebrow">YOUR PERSONAL OBSERVATORY</p>
+                <h2>Little Insights ✦</h2>
+            </div>
+            <button id="close-alerts" class="close-alerts">×</button>
+        </div>
+
+        <div id="smart-alert-list"></div>
+
+        <p class="alert-footer">A little awareness goes a long way.</p>
+    </div>
+</div>
+
+
+                <!-- FINANCIAL OVERVIEW -->
+                <div class="overview-grid">
+
+                    <article class="overview-card">
+                        <p>Total received</p>
+                        <h2 id="total-income">₹0</h2>
+                        <span>Money that came in</span>
+                    </article>
+
+                    <article class="overview-card">
+                        <p>Total spent</p>
+                        <h2 id="total-expenses">₹0</h2>
+                        <span>Money that went out</span>
+                    </article>
+
+                    <article class="overview-card featured-card">
+                        <p>Current balance</p>
+                        <h2 id="current-balance">₹0</h2>
+                        <span>Your available money</span>
+                    </article>
+
+                </div>
+
+
+                
+                <!-- SMART INSIGHTS -->
+                <section class="insights-panel">
+
+                    <div class="section-heading">
+                        <div>
+                            <p class="eyebrow">A LITTLE GUIDANCE</p>
+                            <h2>Insights for you</h2>
+                        </div>
+                    </div>
+
+                </section>
+
+            </section>
+
+
+            <!-- OTHER PAGES -->
+            
+
+<!-- THE QUEST: WISH JAR PAGE -->
+
+<section class="page-section" id="quest-page">
+
+    <div class="quest-header">
+        <p class="eyebrow">A LITTLE MAGIC, A BIG DREAM</p>
+        <h1>The Wish Observatory</h1>
+        <p>Every wish begins with the courage to save for it.</p>
+    </div>
+
+    <div class="wish-world">
+
+        <div class="wish-intro">
+            <span class="wish-label">YOUR DREAM, IN THE MAKING</span>
+            <h2 id="wish-display-name">Your first wish awaits</h2>
+            <p id="wish-display-message">
+                Give your little dream a place to grow.
+            </p>
+        </div>
+
+        <div class="wish-jar-stage" id="wish-jar-stage">
+
+            <div class="jar-aura"></div>
+
+            <div class="wish-jar">
+
+                <div class="jar-stopper">
+                    <div class="stopper-top"></div>
+                    <div class="stopper-neck"></div>
+                </div>
+
+                <div class="jar-neck"></div>
+
+                <div class="jar-body">
+
+                    <div class="jar-liquid" id="jar-liquid">
+                        <div class="liquid-surface"></div>
+                        <div class="liquid-glow"></div>
+                    </div>
+
+                    <div class="jar-treasures">
+                        <span class="jar-coin coin-one">✦</span>
+                        <span class="jar-coin coin-two">✧</span>
+                        <span class="jar-coin coin-three">✦</span>
+                        <span class="jar-coin coin-four">✧</span>
+                        <span class="jar-coin coin-five">✦</span>
+                    </div>
+
+                    <div class="jar-glass-shine shine-left"></div>
+                    <div class="jar-glass-shine shine-right"></div>
+                    <div class="jar-engraving">✧ WISH ✧</div>
+
+                </div>
+
+                <div class="jar-base"></div>
+            </div>
+
+            <div class="jar-ground-glow"></div>
+
+        </div>
+
+        <div class="wish-progress-area">
+
+            <div class="wish-progress-heading">
+                <span>YOUR WISH PROGRESS</span>
+                <strong id="wish-percentage">0%</strong>
+            </div>
+
+            <div class="wish-progress-track">
+                <div class="wish-progress-fill" id="wish-progress-fill"></div>
+            </div>
+
+            <div class="wish-money-details">
+                <div>
+                    <strong id="wish-saved">₹0</strong>
+                    <span>Saved so far</span>
+                </div>
+                <div>
+                    <strong id="wish-target">₹0</strong>
+                    <span>Your target</span>
+                </div>
+                <div>
+                    <strong id="wish-remaining">₹0</strong>
+                    <span>Still to go</span>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="wish-actions">
+            <button class="wish-primary-button" id="create-wish-button">
+                ✧ Create a wish
+            </button>
+
+            <button class="wish-secondary-button"
+                id="add-wish-money-button" hidden>
+                + Add savings
+            </button>
+        </div>
+
+        <p class="wish-deadline" id="wish-deadline"></p>
+
+    </div>
+
+    <div class="wish-form-panel" id="wish-form-panel" hidden>
+
+        <p class="eyebrow">PLANT A DREAM</p>
+        <h2>Create your wish ✨</h2>
+
+        <form id="wish-form">
+
+            <label for="wish-name-input">Name your wish</label>
+            <input id="wish-name-input" type="text"
+                maxlength="50" required
+                placeholder="e.g. New headphones">
+
+            <label for="wish-target-input">Target amount (₹)</label>
+            <input id="wish-target-input" type="number"
+                min="1" step="0.01" required>
+
+            <label for="wish-date-input">Target date</label>
+            <input id="wish-date-input" type="date" required>
+
+            <button type="submit" class="wish-primary-button">
+                ✨ Plant my wish
+            </button>
+
+            <button type="button" id="cancel-wish-button"
+                class="wish-secondary-button">
+                Cancel
+            </button>
+
+        </form>
+    </div>
+
+    <div class="wish-form-panel"
+        id="wish-contribution-panel" hidden>
+
+        <p class="eyebrow">A LITTLE MORE MAGIC</p>
+        <h2>Add to your wish ✨</h2>
+
+        <form id="wish-contribution-form">
+
+            <label for="wish-contribution-input">
+                Contribution amount (₹)
+            </label>
+
+            <input id="wish-contribution-input"
+                type="number" min="0.01" step="0.01"
+                required placeholder="e.g. 100">
+
+            <button type="submit" class="wish-primary-button">
+                Add to my jar
+            </button>
+
+            <button type="button"
+                id="cancel-contribution-button"
+                class="wish-secondary-button">
+                Cancel
+            </button>
+
+        </form>
+    </div>
+
+    <p id="wish-feedback" class="wish-feedback"
+        aria-live="polite"></p>
+
+</section>
+
+<section class="page-section" id="transactions-page">
+    <div class="page-heading">
+        <div>
+            <p class="eyebrow">YOUR MONEY JOURNAL</p>
+            <h1>Transactions</h1>
+            <p class="page-subtitle">Every little choice is part of your money story.</p>
+        </div>
+        <div class="moon-decoration">☾</div>
+    </div>
+
+    <div class="transaction-layout">
+        <div class="glass-panel transaction-form-panel">
+            <div class="panel-heading">
+                <div>
+                    <p class="eyebrow">THE JOURNAL</p>
+                    <h2 id="transaction-form-title">Add an entry</h2>
+                </div>
+                <span class="panel-icon">✦</span>
+            </div>
+
+            <form id="transaction-form">
+                <label for="transaction-date">Date</label>
+                <input type="date" id="transaction-date" required>
+
+                <label for="transaction-type">What happened?</label>
+                <select id="transaction-type" required>
+                    <option value="income">Money received</option>
+                    <option value="expense">Money spent</option>
+                </select>
+
+                <label for="transaction-category">Category</label>
+                <select id="transaction-category" required>
+                    <option value="">Choose a category</option>
+                    <option>Pocket money</option>
+                    <option>Gifts</option>
+                    <option>Food & snacks</option>
+                    <option>Travel</option>
+                    <option>Books & stationery</option>
+                    <option>Entertainment</option>
+                    <option>Shopping</option>
+                    <option>Other</option>
+                </select>
+
+                <label for="transaction-amount">Amount (₹)</label>
+                <input
+                    type="number"
+                    id="transaction-amount"
+                    min="0.01"
+                    step="0.01"
+                    placeholder="e.g. 150"
+                    required
+                >
+
+                <label for="transaction-note">A little note <span class="optional-label">Optional</span></label>
+                <input
+                    type="text"
+                    id="transaction-note"
+                    maxlength="100"
+                    placeholder="e.g. Lunch with friends"
+                >
+
+                <button type="submit" class="primary-button" id="transaction-submit">
+                    <span>✦</span> Save entry
+                </button>
+
+                <button type="button" class="secondary-button hidden" id="cancel-edit">
+                    Cancel editing
+                </button>
+            </form>
+        </div>
+
+        <div class="glass-panel history-panel">
+            <div class="panel-heading">
+                <div>
+                    <p class="eyebrow">YOUR ACTIVITY</p>
+                    <h2>Money trail</h2>
+                </div>
+                <span class="panel-icon">☽</span>
+            </div>
+
+            <input
+                type="search"
+                id="transaction-search"
+                placeholder="Search notes or categories..."
+                class="search-input"
+            >
+
+            <div class="filter-row">
+                <select id="filter-category" aria-label="Filter by category">
+                    <option value="">All categories</option>
+                    <option>Pocket money</option>
+                    <option>Gifts</option>
+                    <option>Food & snacks</option>
+                    <option>Travel</option>
+                    <option>Books & stationery</option>
+                    <option>Entertainment</option>
+                    <option>Shopping</option>
+                    <option>Other</option>
+                </select>
+                <input type="date" id="filter-from" aria-label="From date">
+                <input type="date" id="filter-to" aria-label="To date">
+            </div>
+
+            <div class="history-summary" id="history-summary">
+    Your entries will appear here.
+</div>
+
+<div class="transaction-list" id="transaction-list">
+</div>
+
+</div>
+</section>
+
+<!-- INSIGHTS PAGE -->
+<section class="page-section" id="observatory-page">
+
+    <div class="page-intro">
+        <p class="eyebrow">YOUR MONEY, UNDERSTOOD</p>
+        <h1>The Insights ✦</h1>
+        <p>Discover the patterns behind your spending.</p>
+    </div>
+
+    
+
+<div id="insights-container">
+
+    <!-- CHART 1: SPENDING BY CATEGORY -->
+    <div class="insight-card spending-card">
+        <div class="insight-header">
+            <div>
+                <p class="eyebrow">YOUR MONEY, DECODED</p>
+                <h2>Spending by Category</h2>
+                <p class="insight-subtitle">
+                    Discover where your money goes.
+                </p>
+            </div>
+        </div>
+
+        <div class="donut-layout">
+            <div class="donut-chart">
+                <div class="donut-hole">
+                    <span class="donut-caption">TOTAL SPENT</span>
+                    <strong>₹0</strong>
+                    <span class="donut-period">All time</span>
+                </div>
+            </div>
+
+            <div class="donut-legend"></div>
+        </div>
+    </div>
+
+    
+
+</div>
+
+</section>
+
+
+
+<!-- THE SEASONS PAGE -->
+
+<section class="page-section" id="seasons-page">
+    <div class="page-intro">
+        <p class="eyebrow">YOUR MONTHLY MONEY JOURNAL</p>
+        <h1>The Seasons ❄</h1>
+        <p>Every month brings a new opportunity to grow.</p>
+    </div>
+
+    <div class="seasons-content">
+
+        <div class="season-budget-card">
+            <p class="eyebrow">YOUR MONTHLY BUDGET</p>
+            <h2 id="season-month">December 2026</h2>
+
+            <div class="budget-amount">
+                <span id="season-spent">₹0</span>
+                <span class="budget-divider">/</span>
+                <span id="season-limit">₹0</span>
+            </div>
+
+            <div class="budget-progress">
+                <div id="season-progress-fill"></div>
+            </div>
+
+            <div class="budget-stats">
+                <div>
+                    <span>REMAINING</span>
+                    <strong id="season-remaining">₹0</strong>
+                </div>
+                <div>
+                    <span>SPENT THIS MONTH</span>
+                    <strong id="season-percentage">0%</strong>
+                </div>
+            </div>
+        </div>
+
+        <div class="budget-setup-card">
+            <p class="eyebrow">SET YOUR LIMIT</p>
+            <h2>Plan your month</h2>
+            <p>Choose how much you want to spend this month.</p>
+
+            <div class="budget-input-row">
+                <span>₹</span>
+                <input
+                    type="number"
+                    id="monthly-budget-input"
+                    placeholder="Enter monthly budget"
+                    min="1"
+                >
+            </div>
+
+            <button id="save-monthly-budget">
+                Save Monthly Budget ✦
+            </button>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- NO-SPEND STREAK -->
+
+<section class="page-section" id="streak-page">
+
+    <div class="page-intro">
+        <p class="eyebrow">YOUR JOURNEY TO MINDFUL SPENDING</p>
+        <h1>No-Spend Streak 🔥</h1>
+        <p>Small choices today. Better money habits tomorrow.</p>
+    </div>
+
+    <!-- YOUR EXISTING STREAK CARD -->
+    <div class="no-spend-card">
+
+        <div class="no-spend-header">
+            <div>
+                <p class="eyebrow">A LITTLE SELF-CONTROL, A LOT OF GROWTH</p>
+                <h2>No-Spend Streak 🔥</h2>
+                <p>Celebrate the days you choose not to spend.</p>
+            </div>
+            <span class="streak-icon">✦</span>
+        </div>
+
+        <div class="streak-stats">
+
+            <div class="streak-stat">
+                <strong id="current-streak">0</strong>
+                <span>CURRENT STREAK</span>
+            </div>
+
+            <div class="streak-stat">
+                <strong id="best-streak">0</strong>
+                <span>PERSONAL BEST</span>
+            </div>
+
+        </div>
+
+        <p id="streak-message">
+            Your first no-spend day is waiting!
+        </p>
+
+        <button id="mark-no-spend">
+            ✦ Mark today as a No-Spend Day
+        </button>
+
+        <p id="streak-feedback" aria-live="polite"></p>
+
+    </div>
+
+</section>
+
+<!-- ACHIEVEMENTS PAGE -->
+
+<section class="page-section" id="achievements-page">
+
+    <div class="page-intro">
+        <p class="eyebrow">EVERY LITTLE VICTORY COUNTS</p>
+        <h1>Your Achievements 🏆</h1>
+        <p>A collection of milestones you've earned on your money journey.</p>
+    </div>
+
+    <div class="achievement-summary">
+        <div>
+            <strong id="unlocked-count">0</strong>
+            <span>UNLOCKED</span>
+        </div>
+
+        <div>
+            <strong id="total-achievements">4</strong>
+            <span>TOTAL BADGES</span>
+        </div>
+    </div>
+
+    <div class="achievement-grid" id="achievement-grid">
+        <!-- Achievement badges will appear here -->
+    </div>
+
+</section>
+
+
+</main>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
